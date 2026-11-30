@@ -2,6 +2,7 @@ systems, data & backend engineering - rust, go, python.
 high-load financial data pipelines (clickhouse, postgres, elasticsearch), distributed parsers, and developer tools.
 
 public:
+- [hrn](https://github.com/lunateque/hrn) - multi-agent coding harness, rust reimplementation of the oh-my-pi (omp) architecture (windows-first, native mcp)
 - [quackiso](https://github.com/lunateque/quackiso) - iso 20022 & swift mt as sql in duckdb (rust, official registry)
 - [timbre](https://github.com/lunateque/timbre) - modular opensubsonic music server (rust, std-only core + fuzzing)
 - [trawl](https://github.com/lunateque/trawl) - plan-first music library pipeline with musicbrainz, acoustid & tui (python)
